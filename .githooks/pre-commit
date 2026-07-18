@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Run the workflow-sanity gate on the repo before committing.
+set -euo pipefail
+PYTHONPATH="$(git rev-parse --show-toplevel)" python3 -m cbg.cli check . --strict
